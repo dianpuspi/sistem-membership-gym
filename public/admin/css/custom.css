@@ -1,0 +1,8 @@
+#datatable-buttons_wrapper .row:first-child { flex-wrap: nowrap; align-items: center; margin-bottom: 1rem; }
+#datatable-buttons_wrapper .row:first-child > div:first-child { flex: 0 0 auto; width: auto; }
+#datatable-buttons_wrapper .row:first-child > div:last-child { flex: 1; min-width: 0; }
+#datatable-buttons_filter { text-align: right; margin: 0; }
+#datatable-buttons_filter label { display: inline-flex; align-items: center; margin: 0; }
+#datatable-buttons_filter input { min-width: 0; }
+
+table.dt-responsive:not(.dataTable) { visibility: hidden; }
